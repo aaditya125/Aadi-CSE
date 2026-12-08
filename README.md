@@ -27,4 +27,4 @@ Hi, I'm Aadi 👋
 
 📫 Connect With Me
 
-- GitHub: "My GitHub Profile" https://github.com/aaditya125
+- GitHub: " https://github.com/aaditya125 "
